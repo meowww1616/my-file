@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Bootstrap Landing Page</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+</head>
+<body>
+
+<!-- Navbar -->
+<nav class="navbar navbar-expand-lg navbar-dark bg-dark">
+  <div class="container">
+    <a class="navbar-brand" href="#">My Landing Page</a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navMenu">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse" id="navMenu">
+      <ul class="navbar-nav ms-auto">
+        <li class="nav-item"><a class="nav-link" href="#profile">Profile</a></li>
+        <li class="nav-item"><a class="nav-link" href="#hobbies">Hobbies</a></li>
+        <li class="nav-item"><a class="nav-link" href="#family">Family</a></li>
+        <li class="nav-item"><a class="nav-link" href="#favorites">Favorites</a></li>
+        <li class="nav-item"><a class="nav-link" href="#sports">Sports</a></li>
+        <li class="nav-item"><a class="nav-link" href="#feedback">Feedback</a></li>
+      </ul>
+    </div>
+  </div>
+</nav>
+
+<!-- Hero Section -->
+<section class="bg-primary text-white text-center p-5">
+  <h1>Welcome to My Page</h1>
+  <p class="lead">Explore my profile, hobbies, family, favorites, sports, and share your feedback!</p>
+  <a href="#profile" class="btn btn-light btn-lg">Get Started</a>
+</section>
+
+<!-- Profile -->
+<section id="profile" class="container py-5">
+  <h2 class="mb-4">Profile</h2>
+  <div class="card" style="max-width: 22rem;">
+    <img src="https://via.placeholder.com/300" class="card-img-top" alt="Profile Picture">
+    <div class="card-body">
+      <h5 class="card-title">Justine Mae Agustin</h5>
+      <p class="card-text">
+        I am a passionate individual who loves exploring new ideas, technology, and creative projects.  
+        In my free time, I enjoy learning, connecting with people, and sharing my thoughts through meaningful conversations.  
+        My goal is to make a positive difference in my family’s life and inspire others through kindness and dedication.
+      </p>
+      <a href="#hobbies" class="btn btn-primary">Explore More</a>
+    </div>
+  </div>
+</section>
+
+<!-- Hobbies -->
+<section id="hobbies" class="container py-5">
+  <h2 class="mb-4">Hobbies</h2>
+  <div class="row g-4">
+    <div class="col-md-4">
+      <div class="card text-center">
+        <div class="card-body">
+          <h5 class="card-title">Photography</h5>
+          <p class="card-text">Capturing beautiful moments that tell stories.</p>
+          <span class="badge bg-info">Creative</span>
+        </div>
+      </div>
+    </div>
+    <div class="col-md-4">
+      <div class="card text-center">
+        <div class="card-body">
+          <h5 class="card-title">Gaming</h5>
+          <p class="card-text">Exploring immersive worlds and honing strategy skills.</p>
+          <span class="badge bg-success">Fun</span>
+        </div>
+      </div>
+    </div>
+    <div class="col-md-4">
+      <div class="card text-center">
+        <div class="card-body">
+          <h5 class="card-title">Cooking</h5>
+          <p class="card-text">Experimenting with flavors to create tasty dishes.</p>
+          <span class="badge bg-warning">Tasty</span>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Family -->
+<section id="family" class="container py-5">
+  <h2 class="mb-4">Family Members</h2>
+  <div class="row g-4 text-center">
+    <div class="col-md-4">
+      <img src="mom.jpg" class="rounded-circle mb-3" alt="Mom" width="200" height="200" onerror="this.src='https://via.placeholder.com/200';">
+      <h5>Mom</h5>
+      <p class="text-muted">A loving and caring mother who inspires me every day.</p>
+    </div>
+    <div class="col-md-4">
+      <img src="justine.jpg" class="rounded-circle mb-3" alt="Justine Mae Agustin" width="200" height="200" onerror="this.src='https://via.placeholder.com/200';">
+      <h5>Justine Mae Agustin (Me)</h5>
+      <p class="text-muted">That’s me! A cheerful sister who loves pizza, Demon Slayer, and every music piece I hear.</p>
+    </div>
+    <div class="col-md-4">
+      <img src="brother.jpg" class="rounded-circle mb-3" alt="Brother" width="200" height="200" onerror="this.src='https://via.placeholder.com/200';">
+      <h5>Brother</h5>
+      <p class="text-muted">A supportive brother who always has my back.</p>
+    </div>
+  </div>
+</section>
+<!-- Favorites -->
+<section id="favorites" class="container py-5">
+  <h2 class="mb-4">Favorites</h2>
+  <ul class="list-group">
+    <li class="list-group-item d-flex justify-content-between align-items-center">
+      Pizza <span class="badge bg-primary rounded-pill">Food</span>
+    </li>
+    <li class="list-group-item d-flex justify-content-between align-items-center">
+      Demon Slayer <span class="badge bg-danger rounded-pill">Anime</span>
+    </li>
+    <li class="list-group-item d-flex justify-content-between align-items-center">
+      Bawat Piyesa <span class="badge bg-success rounded-pill">Music</span>
+    </li>
+  </ul>
+</section>
+
+<!-- Sports -->
+<section id="sports" class="container py-5">
+  <h2 class="mb-4">Sports</h2>
+  <div class="row">
+    <div class="col-md-4"><img src="https://via.placeholder.com/300" class="img-fluid rounded" alt="Sport"></div>
+    <div class="col-md-4"><img src="https://via.placeholder.com/300" class="img-fluid rounded" alt="Sport"></div>
+    <div class="col-md-4"><img src="https://via.placeholder.com/300" class="img-fluid rounded" alt="Sport"></div>
+  </div>
+</section>
+
+<!-- Feedback -->
+<section id="feedback" class="container py-5">
+  <h2 class="mb-4">Feedback Form</h2>
+  <form>
+    <div class="mb-3">
+      <label class="form-label">Name</label>
+      <input type="text" class="form-control" placeholder="Enter your name">
+    </div>
+    <div class="mb-3">
+      <label class="form-label">Feedback</label>
+      <textarea class="form-control" rows="3"></textarea>
+    </div>
+    <button type="submit" class="btn btn-primary">Submit</button>
+  </form>
+</section>
+
+<!-- Footer -->
+<footer class="bg-dark text-white text-center p-3">
+  &copy; 2025 My Landing Page
+</footer>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
